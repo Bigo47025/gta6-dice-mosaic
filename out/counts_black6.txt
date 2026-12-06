@@ -1,0 +1,15 @@
+Grid 80x125 = 10000 dice
+B1: 1210
+B2: 2564
+B3: 2706
+B4: 2236
+B5: 749
+B6: 228
+BL: 111
+PU: 3
+PK: 92
+RD: 46
+OR: 55
+BLACK total: 9693
+WHITE total: 0
+COLORED total: 307
