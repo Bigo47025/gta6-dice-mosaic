@@ -12,6 +12,8 @@ This is a fan project. Grand Theft Auto and GTA VI art belong to [Rockstar Games
 
 </div>
 
+**Prefer your browser?** Try [Dice Mosaic Studio](https://bigo47025.github.io/dice-mosaic-studio/) ([source](https://github.com/Bigo47025/dice-mosaic-studio)): upload any photo, pick a grid and die size, and get a live preview, counts, size, rough cost and a CSV, with no install.
+
 ## Before and after
 
 The script starts from a cropped still of the finished piece and maps each cell to a die face.
