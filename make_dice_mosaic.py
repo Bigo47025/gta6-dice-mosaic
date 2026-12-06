@@ -11,7 +11,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
 
 ap = argparse.ArgumentParser()
-ap.add_argument("ref", nargs="?", default="reference_crop.png")
+ap.add_argument("ref", nargs="?", default="data/reference_crop.png")
 ap.add_argument("--cols", type=int, default=80)
 ap.add_argument("--rows", type=int, default=125)
 ap.add_argument("--mode", choices=["bw12", "black6"], default="bw12")

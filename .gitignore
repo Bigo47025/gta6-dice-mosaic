@@ -9,3 +9,6 @@ venv/
 .vscode/
 *.egg-info/
 .Python
+out/
+node_modules
+*.log
